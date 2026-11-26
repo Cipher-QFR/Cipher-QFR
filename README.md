@@ -1,3 +1,5 @@
+<p align="center"><img src="Fredrick.jpg" width="120" alt="Fredrick" /></p>
+
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Fredrick+👋;Statistics+%26+Python+Developer;Building+ZYRAQ+—+M-Pesa+Financial+Intelligence" alt="Typing intro" />
 </h1>
@@ -50,9 +52,8 @@
 
 ## 🚀 Featured Projects
 
-- **[ZYRAQ](link-to-repo)**: M-Pesa SMS parser with SQLite storage, analytics, and a live dashboard
-- **[Project 2](link)**: short one-line description
+- **[ZYRAQ](https://github.com/Cipher-QFR/ZYRAQ)**: M-Pesa SMS parser with SQLite storage, analytics, and a live dashboard
 
 ## 📫 Connect
 
-[Email](mailto:your@email.com) · [LinkedIn](link) · [Portfolio](link)
+[Email](mailto:[your-email]) · [LinkedIn]([your-linkedin-url]) · [Portfolio]([your-portfolio-url])
