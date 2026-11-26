@@ -1,7 +1,7 @@
-<p align="center"><img src="Fredrick.jpg" width="120" alt="Fredrick" /></p>
+<p align="center"><img src="Fredrick.jpg" width="120" alt="Fredrick Kyalo" /></p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Fredrick+👋;Statistics+%26+Python+Developer;Building+ZYRAQ+—+M-Pesa+Financial+Intelligence" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=007BFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Fredrick Kyalo+👋;Statistics+%26+Python+Developer;Building+ZYRAQ+—+M-Pesa+Financial+Intelligence" alt="Typing intro" />
 </h1>
 
 - 🎓 BSc Mathematics (Statistics), Pwani University
@@ -52,8 +52,8 @@
 
 ## 🚀 Featured Projects
 
-- **[ZYRAQ](https://github.com/Cipher-QFR/ZYRAQ)**: M-Pesa SMS parser with SQLite storage, analytics, and a live dashboard
+- **[ZAYRAQ](https://github.com/Cipher-QFR/ZAYRAQ)**: M-Pesa SMS parser with SQLite storage, analytics, and a live dashboard
 
 ## 📫 Connect
 
-[Email](mailto:[your-email]) · [LinkedIn]([your-linkedin-url]) · [Portfolio]([your-portfolio-url])
+[Email](mailto:[Kyalofredrick052@gmail.com]) · [LinkedIn]([your-linkedin-url]) · [Portfolio]([your-portfolio-url])
